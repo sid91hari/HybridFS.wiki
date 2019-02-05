@@ -11,8 +11,11 @@
 3. Use the HybridFS function on your datasets
 
 `> FS=HybridFS(input.df=tr, target.var.name='Survived')`
+
 `#Error: .onLoad failed in loadNamespace() for 'rJava', details:`
+
 `#  call: fun(libname, pkgname)`
+
 `#  error: JAVA_HOME cannot be determined from the Registry`
 
 **Setup Java Package to install rJava**
@@ -26,7 +29,9 @@ rJava package needs to be installed to use HybridFS. It is mandatory to have Jav
 2. Load rJava package
 
 `> library(rJava)`
+
 `#Error: package or namespace load failed for ‘rJava’ in get(Info[i, 1], envir = env):`
+
 `# lazy-load database 'C:/Users/username/Documents/R/win-library/3.5/rJava/R/rJava.rdb' is corrupt`
 
 **To solve the error**
@@ -44,6 +49,7 @@ rJava package needs to be installed to use HybridFS. It is mandatory to have Jav
 `> library(rJava)`
 
 `#Warning message:`
+
 `#package ‘rJava’ was built under R version 3.5.2`
 
 5. Use the HybridFS function on your datasets
